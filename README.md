@@ -75,6 +75,7 @@ These are not necessarily AI-assisted, but they show large ecosystems replacing 
 - [Corrode](https://github.com/jameysharp/corrode) - Older C-to-Rust translator, useful historical context for deterministic translation.
 - [ShiftCodex](https://shiftcodex.com/) - AI code migration platform built around translate, test, fix, and re-run loops.
 - [VLTR](https://www.vltr.ai/) - AI-powered C/C++ to Rust migration tool.
+- [MorphProof](https://github.com/nazeeh111/MorphProof) - Compares Python code with its Rust transformation using tests and minimized counterexamples.
 
 ## Research
 
